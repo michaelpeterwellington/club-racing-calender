@@ -51,7 +51,10 @@ export const organisers = [
     note: 'The only club racing on a short circuit on the Isle of Man. ARA run their own '
       + 'race school and pre-licence courses alongside the meetings, and pair most race '
       + 'Sundays with a test day on the Saturday before.' },
-  { id: 'mcui-ulster',   name: 'MCUI Ulster Centre clubs',                short: 'MCUI Ulster', website: null },
+  { id: 'mcui-ulster',   name: 'MCUI Ulster Centre clubs',                short: 'MCUI Ulster', website: null,
+    note: 'The Northern Ireland road racing season. Each meeting is run by its own club '
+      + 'under an MCUI Ulster Centre permit, and the dates are released as one calendar, '
+      + 'which is why they are held here under the Centre rather than club by club.' },
   { id: 'melville',      name: 'Melville Motor Club',                     short: 'Melville', website: null },
   { id: 'kmsc',          name: 'Knockhill Motor Sports Club (KMSC)',      short: 'KMSC',     website: 'https://www.knockhill.com/events/kmsc',
     note: 'Knockhill is Scotland\u2019s only short circuit, and KMSC is the club that races on it \u2014 '

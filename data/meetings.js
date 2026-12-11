@@ -469,4 +469,33 @@ export const meetings = [
     circuit: 'olivers-mount', organiser: 'auto-66', status: 'confirmed',
     name: 'The HMH Civils Gold Cup',
     source: 'Oliver\u2019s Mount 2027 calendar' },
+
+  /* ---------------- MCUI Ulster Centre 2027 ----------------
+     The Northern Ireland road racing season, released by the Centre as one
+     calendar. Every date matches the weekday printed against it. The North West
+     200 is one meeting spanning Tuesday to Saturday, not three, so it is held as
+     a single span — which is also how it blocks the week for anyone entering it.
+     Clough is new to the circuit list: the Mid Antrim 150 has run there since
+     1989, having moved from Rathkenny.                                           */
+  { id: 'mcui-2027-cookstown-100', start: '2027-04-23', end: '2027-04-24',
+    circuit: 'cookstown', organiser: 'mcui-ulster', status: 'confirmed',
+    name: 'Cookstown 100',
+    source: 'MCUI Ulster Centre 2027 calendar' },
+  { id: 'mcui-2027-nw200', start: '2027-05-11', end: '2027-05-15',
+    circuit: 'nw200', organiser: 'mcui-ulster', status: 'confirmed',
+    name: 'North West 200',
+    notes: 'Practice Tuesday and Thursday, racing Saturday \u2014 the meeting takes the whole week.',
+    source: 'MCUI Ulster Centre 2027 calendar' },
+  { id: 'mcui-2027-tandragee-100', start: '2027-06-25', end: '2027-06-26',
+    circuit: 'tandragee', organiser: 'mcui-ulster', status: 'confirmed',
+    name: 'Tandragee 100',
+    source: 'MCUI Ulster Centre 2027 calendar' },
+  { id: 'mcui-2027-mid-antrim-150', start: '2027-07-23', end: '2027-07-24',
+    circuit: 'clough', organiser: 'mcui-ulster', status: 'confirmed',
+    name: 'Mid Antrim 150',
+    source: 'MCUI Ulster Centre 2027 calendar' },
+  { id: 'mcui-2027-armoy', start: '2027-07-30', end: '2027-07-31',
+    circuit: 'armoy', organiser: 'mcui-ulster', status: 'confirmed',
+    name: 'Armoy Road Races',
+    source: 'MCUI Ulster Centre 2027 calendar' },
 ];
